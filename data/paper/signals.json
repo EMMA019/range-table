@@ -28237,6 +28237,34 @@
       "ref_close": 638.39,
       "low20": 600.02,
       "source": "morning_entry_near_到達"
+    },
+    {
+      "signal_date": "2026-12-14",
+      "symbol": "SUPN",
+      "ref_close": 29.27,
+      "low20": 28.15,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-14",
+      "symbol": "RCUS",
+      "ref_close": 16.96,
+      "low20": 15.32,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-14",
+      "symbol": "IP",
+      "ref_close": 30.56,
+      "low20": 28.42,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-14",
+      "symbol": "POET",
+      "ref_close": 3.73,
+      "low20": 3.2,
+      "source": "alerts_entry_in_ok"
     }
   ]
 }
