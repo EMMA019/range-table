@@ -28874,6 +28874,34 @@
       "ref_close": 407.17,
       "low20": 394.47,
       "source": "morning_entry_near_到達"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "symbol": "ARWR",
+      "ref_close": 46.33,
+      "low20": 41.17,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "symbol": "INTC",
+      "ref_close": 53.65,
+      "low20": 49.16,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "symbol": "VTRS",
+      "ref_close": 19.29,
+      "low20": 18.58,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "symbol": "NVTS",
+      "ref_close": 6.92,
+      "low20": 5.83,
+      "source": "alerts_entry_in_ok"
     }
   ]
 }
