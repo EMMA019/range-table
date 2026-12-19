@@ -1,9 +1,9 @@
 {
   "v": 1,
   "rulesCommit": "83181044326c4d5cbd5f84b52c3815438ee00de2",
-  "generatedAt": "2026-12-18",
+  "generatedAt": "2026-12-19",
   "start": "2026-10-05",
-  "asOf": "2026-12-16",
+  "asOf": "2026-12-17",
   "rules": [
     "開始は 2026-10-05。ブックは4つ、それぞれ現金 $3,200。箱と RSI は同時5件、1件 $300–$450、整数株、往復手数料 $0.70。売却代金は翌セッションまで使えない。",
     "箱: 反発1日以上、終値が20日箱の15%線以上、ATR 3%以上、終値 $550以下。利確は翌日始値+1ATR。損切りは終値がシグナル日の20日安値を下回ったときの終値。20営業日で期限。シグナルは終値、買いは翌営業日の始値。",
@@ -12,16 +12,16 @@
     "QQQは開始日の始値で口座全額を整数株にする。1件 $450の上限は使わない。往復手数料 $0.70は最終足で引く。",
     "ルールはここで固定する。結果を見てエントリーも出口も変えない。"
   ],
-  "note": "2026-10-05 から 2026-12-16 の確定足。シグナルは終値、買いは翌始値。",
+  "note": "2026-10-05 から 2026-12-17 の確定足。シグナルは終値、買いは翌始値。",
   "books": [
     {
       "id": "box-ticker",
       "label": "箱・ATR≥3%・ティッカー順",
-      "n": 47,
-      "totalUsd": -695.17,
-      "endEquity": 2504.83,
+      "n": 49,
+      "totalUsd": -552.61,
+      "endEquity": 2647.39,
       "mtmDdUsd": 774.64,
-      "realizedDdUsd": 698.87,
+      "realizedDdUsd": 683.34,
       "daily": [
         {
           "date": "2026-10-05",
@@ -280,19 +280,24 @@
         },
         {
           "date": "2026-12-16",
-          "equity": 2504.83,
-          "realizedEquity": 2504.83
+          "equity": 2507.63,
+          "realizedEquity": 2520.36
+        },
+        {
+          "date": "2026-12-17",
+          "equity": 2647.39,
+          "realizedEquity": 2647.39
         }
       ]
     },
     {
       "id": "box-rs",
       "label": "箱・ATR≥3%・20日の対SPY",
-      "n": 44,
-      "totalUsd": -450.61,
-      "endEquity": 2749.39,
+      "n": 46,
+      "totalUsd": -359.75,
+      "endEquity": 2840.25,
       "mtmDdUsd": 669.64,
-      "realizedDdUsd": 454.31,
+      "realizedDdUsd": 442.94,
       "daily": [
         {
           "date": "2026-10-05",
@@ -551,19 +556,24 @@
         },
         {
           "date": "2026-12-16",
-          "equity": 2749.39,
-          "realizedEquity": 2749.39
+          "equity": 2752.89,
+          "realizedEquity": 2764.08
+        },
+        {
+          "date": "2026-12-17",
+          "equity": 2840.25,
+          "realizedEquity": 2840.25
         }
       ]
     },
     {
       "id": "rsi2",
       "label": "RSI(2)<10",
-      "n": 67,
-      "totalUsd": -647.45,
-      "endEquity": 2552.55,
+      "n": 70,
+      "totalUsd": -557.57,
+      "endEquity": 2642.43,
       "mtmDdUsd": 748.46,
-      "realizedDdUsd": 695.57,
+      "realizedDdUsd": 685.82,
       "daily": [
         {
           "date": "2026-10-05",
@@ -822,8 +832,13 @@
         },
         {
           "date": "2026-12-16",
-          "equity": 2552.55,
-          "realizedEquity": 2552.55
+          "equity": 2553.95,
+          "realizedEquity": 2566.35
+        },
+        {
+          "date": "2026-12-17",
+          "equity": 2642.43,
+          "realizedEquity": 2642.43
         }
       ]
     },
@@ -831,10 +846,10 @@
       "id": "qqq",
       "label": "QQQを口座いっぱい",
       "n": 1,
-      "totalUsd": -442.34,
-      "endEquity": 2757.66,
+      "totalUsd": -328.54,
+      "endEquity": 2871.46,
       "mtmDdUsd": 604.84,
-      "realizedDdUsd": 442.34,
+      "realizedDdUsd": 328.54,
       "daily": [
         {
           "date": "2026-10-05",
@@ -1093,8 +1108,13 @@
         },
         {
           "date": "2026-12-16",
-          "equity": 2757.66,
-          "realizedEquity": 2757.66
+          "equity": 2758.36,
+          "realizedEquity": 3200
+        },
+        {
+          "date": "2026-12-17",
+          "equity": 2871.46,
+          "realizedEquity": 2871.46
         }
       ]
     }
