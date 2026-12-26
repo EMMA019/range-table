@@ -6,13 +6,13 @@
     "thesis_facts": "残す。箱29%・保有相関0.06で分散効果大。反発未確認。決算は10/28推定。",
     "thesis_hypothesis": "",
     "entry_line": 259,
-    "entry_basis": "直近安値 $259.00（直近10営業日の最安値・2026-12-16、Yahoo日足、2026-12-24）",
+    "entry_basis": "直近安値 $259.00（直近10営業日の最安値・2026-12-16、Yahoo日足、2026-12-25）",
     "review_line": 259,
-    "review_basis": "20日安値 $259.00（基準日終値 2026-12-24、Yahoo日足、2026-12-24）",
+    "review_basis": "20日安値 $259.00（基準日終値 2026-12-24、Yahoo日足、2026-12-25）",
     "earnings_date": "2026-10-28",
     "status": "候補",
     "recommended_by": "Alex/Sarah/Nova/Colin",
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
   },
   {
     "ticker": "AMZN",
@@ -21,13 +21,13 @@
     "thesis_facts": "残す。箱23%・相関0.24。反発未確認。決算は10/29推定。",
     "thesis_hypothesis": "",
     "entry_line": 245.56,
-    "entry_basis": "直近安値 $245.56（直近10営業日の最安値・2026-12-16、Yahoo日足、2026-12-24）",
+    "entry_basis": "直近安値 $245.56（直近10営業日の最安値・2026-12-16、Yahoo日足、2026-12-25）",
     "review_line": 245.56,
-    "review_basis": "20日安値 $245.56（基準日終値 2026-12-24、Yahoo日足、2026-12-24）",
+    "review_basis": "20日安値 $245.56（基準日終値 2026-12-24、Yahoo日足、2026-12-25）",
     "earnings_date": "2026-10-29",
     "status": "候補",
     "recommended_by": "Alex/Sarah/Nova/Colin",
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
   },
   {
     "ticker": "CEG",
@@ -36,13 +36,13 @@
     "thesis_facts": "残す。箱20%、10/1に1日反発。相関0.46。",
     "thesis_hypothesis": "",
     "entry_line": 225.43,
-    "entry_basis": "直近安値 $225.43（直近10営業日の最安値・2026-12-11、Yahoo日足、2026-12-24）",
+    "entry_basis": "直近安値 $225.43（直近10営業日の最安値・2026-12-11、Yahoo日足、2026-12-25）",
     "review_line": 225.43,
-    "review_basis": "20日安値 $225.43（基準日終値 2026-12-24、Yahoo日足、2026-12-24）",
+    "review_basis": "20日安値 $225.43（基準日終値 2026-12-24、Yahoo日足、2026-12-25）",
     "earnings_date": "2026-11-06",
     "status": "候補",
     "recommended_by": "Alex/Sarah/Nova/Colin",
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
   },
   {
     "ticker": "AKAM",
@@ -51,13 +51,13 @@
     "thesis_facts": "残す。箱22%・反発未確認。Anthropic IPOの関係者（向きは不明）。",
     "thesis_hypothesis": "",
     "entry_line": 105.44,
-    "entry_basis": "直近安値 $105.44（直近10営業日の最安値・2026-12-15、Yahoo日足、2026-12-24）",
+    "entry_basis": "直近安値 $105.44（直近10営業日の最安値・2026-12-15、Yahoo日足、2026-12-25）",
     "review_line": 87.98,
-    "review_basis": "20日安値 $87.98（基準日終値 2026-12-24、Yahoo日足、2026-12-24）",
+    "review_basis": "20日安値 $87.98（基準日終値 2026-12-24、Yahoo日足、2026-12-25）",
     "earnings_date": "2026-11-05",
     "status": "候補",
     "recommended_by": "Alex/Sarah/Nova/Colin",
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
   },
   {
     "ticker": "VRSK",
@@ -66,13 +66,13 @@
     "thesis_facts": "新規。箱16.5%・2日続伸・保有相関−0.50。ソフト株安に巻き込まれる注意。",
     "thesis_hypothesis": "",
     "entry_line": 203.06,
-    "entry_basis": "直近安値 $203.06（直近10営業日の最安値・2026-12-16、Yahoo日足、2026-12-24）",
+    "entry_basis": "直近安値 $203.06（直近10営業日の最安値・2026-12-16、Yahoo日足、2026-12-25）",
     "review_line": 196.48,
-    "review_basis": "20日安値 $196.48（基準日終値 2026-12-24、Yahoo日足、2026-12-24）",
+    "review_basis": "20日安値 $196.48（基準日終値 2026-12-24、Yahoo日足、2026-12-25）",
     "earnings_date": "2026-11-04",
     "status": "候補",
     "recommended_by": "Alex/Sarah/Nova/Colin",
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
   },
   {
     "ticker": "EOG",
@@ -81,13 +81,13 @@
     "thesis_facts": "新規。箱23.6%、10/1に1日反発、相関−0.35で業種が分散。",
     "thesis_hypothesis": "",
     "entry_line": 133.8,
-    "entry_basis": "直近安値 $133.80（直近10営業日の最安値・2026-12-16、Yahoo日足、2026-12-24）",
+    "entry_basis": "直近安値 $133.80（直近10営業日の最安値・2026-12-16、Yahoo日足、2026-12-25）",
     "review_line": 133.8,
-    "review_basis": "20日安値 $133.80（基準日終値 2026-12-24、Yahoo日足、2026-12-24）",
+    "review_basis": "20日安値 $133.80（基準日終値 2026-12-24、Yahoo日足、2026-12-25）",
     "earnings_date": "2026-11-05",
     "status": "候補",
     "recommended_by": "Alex/Sarah/Nova/Colin",
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
   },
   {
     "ticker": "MO",
@@ -96,13 +96,13 @@
     "thesis_facts": "新規（反発待ち）。箱11.3%・相関−0.45。安値更新が止まるまで待つ。",
     "thesis_hypothesis": "",
     "entry_line": 72.69,
-    "entry_basis": "直近安値 $72.69（直近10営業日の最安値・2026-12-16、Yahoo日足、2026-12-24）",
+    "entry_basis": "直近安値 $72.69（直近10営業日の最安値・2026-12-16、Yahoo日足、2026-12-25）",
     "review_line": 72.69,
-    "review_basis": "20日安値 $72.69（基準日終値 2026-12-24、Yahoo日足、2026-12-24）",
+    "review_basis": "20日安値 $72.69（基準日終値 2026-12-24、Yahoo日足、2026-12-25）",
     "earnings_date": "2026-10-29",
     "status": "候補",
     "recommended_by": "Alex/Sarah/Nova/Colin",
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
   },
   {
     "ticker": "GEHC",
@@ -111,13 +111,13 @@
     "thesis_facts": "新規（反発待ち）。箱11.8%・相関−0.44。安値更新が止まるまで待つ。",
     "thesis_hypothesis": "",
     "entry_line": 75.06,
-    "entry_basis": "直近安値 $75.06（直近10営業日の最安値・2026-12-16、Yahoo日足、2026-12-24）",
+    "entry_basis": "直近安値 $75.06（直近10営業日の最安値・2026-12-16、Yahoo日足、2026-12-25）",
     "review_line": 75.06,
-    "review_basis": "20日安値 $75.06（基準日終値 2026-12-24、Yahoo日足、2026-12-24）",
+    "review_basis": "20日安値 $75.06（基準日終値 2026-12-24、Yahoo日足、2026-12-25）",
     "earnings_date": "2026-11-04",
     "status": "候補",
     "recommended_by": "Alex/Sarah/Nova/Colin",
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
   },
   {
     "ticker": "MDT",
@@ -126,12 +126,12 @@
     "thesis_facts": "新規（反発待ち）。箱12.8%・相関−0.37。決算が一番遠い（11/17推定）。",
     "thesis_hypothesis": "",
     "entry_line": 89.64,
-    "entry_basis": "直近安値 $89.64（直近10営業日の最安値・2026-12-11、Yahoo日足、2026-12-24）",
+    "entry_basis": "直近安値 $89.64（直近10営業日の最安値・2026-12-11、Yahoo日足、2026-12-25）",
     "review_line": 89.64,
-    "review_basis": "20日安値 $89.64（基準日終値 2026-12-24、Yahoo日足、2026-12-24）",
+    "review_basis": "20日安値 $89.64（基準日終値 2026-12-24、Yahoo日足、2026-12-25）",
     "earnings_date": "2026-11-17",
     "status": "候補",
     "recommended_by": "Alex/Sarah/Nova/Colin",
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
   }
 ]
