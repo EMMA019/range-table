@@ -31912,6 +31912,699 @@
       "ref_close": 23.75,
       "low20": 21,
       "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "DOCU",
+      "ref_close": 80.95,
+      "low20": 75.38,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "SMTC",
+      "ref_close": 107.05,
+      "low20": 97.22,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "MTSI",
+      "ref_close": 230.53,
+      "low20": 209.86,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "ICHR",
+      "ref_close": 27.29,
+      "low20": 24.54,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "BDC",
+      "ref_close": 102.68,
+      "low20": 96.02,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "IDCC",
+      "ref_close": 261.38,
+      "low20": 250.45,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "FRPT",
+      "ref_close": 61.62,
+      "low20": 58,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "MMS",
+      "ref_close": 60.75,
+      "low20": 58.39,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "GFS",
+      "ref_close": 37.99,
+      "low20": 35.74,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "BKNG",
+      "ref_close": 149.19,
+      "low20": 144.65,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "FCFS",
+      "ref_close": 173.47,
+      "low20": 168.96,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "PINS",
+      "ref_close": 19.85,
+      "low20": 18.53,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "ALG",
+      "ref_close": 140.88,
+      "low20": 136.99,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "MAT",
+      "ref_close": 13.93,
+      "low20": 13.29,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "SNPS",
+      "ref_close": 419.66,
+      "low20": 391.86,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "ENTG",
+      "ref_close": 143.66,
+      "low20": 132.34,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "DY",
+      "ref_close": 176.29,
+      "low20": 167.86,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "USLM",
+      "ref_close": 102.75,
+      "low20": 97.73,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "GLW",
+      "ref_close": 105.91,
+      "low20": 98.56,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "ASTH",
+      "ref_close": 29.79,
+      "low20": 28.13,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "CENTA",
+      "ref_close": 31.15,
+      "low20": 30.46,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "SPSC",
+      "ref_close": 76.19,
+      "low20": 73.71,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "HE",
+      "ref_close": 7.67,
+      "low20": 7.38,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "TBBK",
+      "ref_close": 45.27,
+      "low20": 43.43,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "ACN",
+      "ref_close": 230.71,
+      "low20": 210.63,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "ROAD",
+      "ref_close": 72.33,
+      "low20": 69.02,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "ATMU",
+      "ref_close": 52.63,
+      "low20": 50.39,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "FA",
+      "ref_close": 21.2,
+      "low20": 19.85,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "GPC",
+      "ref_close": 118.22,
+      "low20": 111.16,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "PLXS",
+      "ref_close": 192.36,
+      "low20": 183.69,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "KLAC",
+      "ref_close": 139.43,
+      "low20": 132.65,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "KAI",
+      "ref_close": 269.82,
+      "low20": 260.04,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "ECPG",
+      "ref_close": 97.19,
+      "low20": 94.54,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "ETSY",
+      "ref_close": 74.8,
+      "low20": 71.01,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "Q",
+      "ref_close": 108.53,
+      "low20": 102.06,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "WU",
+      "ref_close": 5.91,
+      "low20": 5.64,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "CSW",
+      "ref_close": 281.2,
+      "low20": 266.83,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "COCO",
+      "ref_close": 55.73,
+      "low20": 52.25,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "SRPT",
+      "ref_close": 13.89,
+      "low20": 12.89,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "TGTX",
+      "ref_close": 64.67,
+      "low20": 61.11,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "TWLO",
+      "ref_close": 175.47,
+      "low20": 164.47,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "PDFS",
+      "ref_close": 33.92,
+      "low20": 32.32,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "EVR",
+      "ref_close": 276.5,
+      "low20": 265.07,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "LGND",
+      "ref_close": 287.11,
+      "low20": 272.05,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "FUL",
+      "ref_close": 46.71,
+      "low20": 44.92,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "ASX",
+      "ref_close": 30.85,
+      "low20": 28.8,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "BBY",
+      "ref_close": 95.12,
+      "low20": 89.94,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "PBH",
+      "ref_close": 47.55,
+      "low20": 44.76,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "SWKS",
+      "ref_close": 78.53,
+      "low20": 74.15,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "RHI",
+      "ref_close": 34.63,
+      "low20": 33.07,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "BFH",
+      "ref_close": 85.12,
+      "low20": 80.21,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "AIN",
+      "ref_close": 61.44,
+      "low20": 59,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "LUV",
+      "ref_close": 42.81,
+      "low20": 40.6,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "CG",
+      "ref_close": 37.15,
+      "low20": 35.09,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "UCTT",
+      "ref_close": 35.41,
+      "low20": 32.77,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "RRC",
+      "ref_close": 46.85,
+      "low20": 44.55,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "LRCX",
+      "ref_close": 181.22,
+      "low20": 171.21,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "PENG",
+      "ref_close": 38.37,
+      "low20": 35.26,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "BURL",
+      "ref_close": 219.79,
+      "low20": 212.12,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "VRTS",
+      "ref_close": 101.34,
+      "low20": 95.09,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "CRH",
+      "ref_close": 88.07,
+      "low20": 82.52,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "MHK",
+      "ref_close": 136.01,
+      "low20": 129.38,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "SLM",
+      "ref_close": 14.9,
+      "low20": 14.28,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "WHD",
+      "ref_close": 57.12,
+      "low20": 53.47,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "INVX",
+      "ref_close": 21.85,
+      "low20": 20.71,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "TFIN",
+      "ref_close": 50.12,
+      "low20": 47.12,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "TDC",
+      "ref_close": 32.72,
+      "low20": 30.41,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "REZI",
+      "ref_close": 20.16,
+      "low20": 19.01,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "ADBE",
+      "ref_close": 205.01,
+      "low20": 194.89,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "OMCL",
+      "ref_close": 32.39,
+      "low20": 31.06,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "AMN",
+      "ref_close": 31.63,
+      "low20": 29.69,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "ALAB",
+      "ref_close": 197.75,
+      "low20": 174.36,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "SCHL",
+      "ref_close": 33.94,
+      "low20": 32.12,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "AR",
+      "ref_close": 33.55,
+      "low20": 31.73,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "CRSR",
+      "ref_close": 11.33,
+      "low20": 10.54,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "FICO",
+      "ref_close": 629.72,
+      "low20": 605,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "HMN",
+      "ref_close": 46.74,
+      "low20": 44.35,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "NSP",
+      "ref_close": 43.41,
+      "low20": 39.7,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "GHC",
+      "ref_close": 1122.65,
+      "low20": 1055.67,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "NOW",
+      "ref_close": 80.25,
+      "low20": 74.24,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "WWW",
+      "ref_close": 23.03,
+      "low20": 21.28,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "EGBN",
+      "ref_close": 29.52,
+      "low20": 27.39,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "CPB",
+      "ref_close": 21.18,
+      "low20": 19.52,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "GBX",
+      "ref_close": 32.98,
+      "low20": 30,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "GPK",
+      "ref_close": 10.55,
+      "low20": 9.71,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "CXM",
+      "ref_close": 5.88,
+      "low20": 5.46,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "QTWO",
+      "ref_close": 59.88,
+      "low20": 56,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "LZ",
+      "ref_close": 4.05,
+      "low20": 3.82,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "CENX",
+      "ref_close": 27.53,
+      "low20": 25.36,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "FG",
+      "ref_close": 19.5,
+      "low20": 18.02,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "LYB",
+      "ref_close": 48.41,
+      "low20": 44.39,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "CVI",
+      "ref_close": 26.22,
+      "low20": 23.4,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "KSS",
+      "ref_close": 22.89,
+      "low20": 20.69,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "PZZA",
+      "ref_close": 16.82,
+      "low20": 15.5,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "DLX",
+      "ref_close": 22.19,
+      "low20": 19.75,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "NX",
+      "ref_close": 15.62,
+      "low20": 14.03,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "VYX",
+      "ref_close": 8.49,
+      "low20": 7.83,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "WGO",
+      "ref_close": 23.82,
+      "low20": 21,
+      "source": "alerts_entry_in_ok"
+    },
+    {
+      "signal_date": "2026-12-29",
+      "symbol": "MU",
+      "ref_close": 712.35,
+      "low20": 653.88,
+      "source": "morning_entry_near_到達"
     }
   ]
 }
